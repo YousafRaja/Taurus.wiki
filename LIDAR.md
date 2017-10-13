@@ -3,9 +3,7 @@ http://wiki.ros.org/hokuyo_node/Tutorials/UsingTheHokuyoNode
 http://wiki.ros.org/urg_node
 
 
-Quick Start --------------
+Quick Start 
 roscore
 check with: ls -l /dev/ttyACM0 , should be crw-rw-rw-
-rosrun urg_node urg_node -
---------------------------
-
+rosrun urg_node urg_node 
