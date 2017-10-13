@@ -1,9 +1,14 @@
 MODEL:URG-04LX-UG01
+
 http://wiki.ros.org/hokuyo_node/Tutorials/UsingTheHokuyoNode
+
 http://wiki.ros.org/urg_node
 
 
 Quick Start 
+
 roscore
+
 check with: ls -l /dev/ttyACM0 , should be crw-rw-rw-
+
 rosrun urg_node urg_node 
