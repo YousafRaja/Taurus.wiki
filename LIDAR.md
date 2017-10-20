@@ -11,6 +11,8 @@ roscore
 
 check with: ls -l /dev/ttyACM0 , should be crw-rw-rw-
 
+run $ sudo chmod a+rw /dev/ttyACM0
+
 rosrun urg_node urg_node 
 
 http://wiki.ros.org/laser_pipeline/Tutorials/IntroductionToWorkingWithLaserScannerData
