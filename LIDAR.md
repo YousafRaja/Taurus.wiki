@@ -16,3 +16,11 @@ run $ sudo chmod a+rw /dev/ttyACM0
 rosrun urg_node urg_node 
 
 http://wiki.ros.org/laser_pipeline/Tutorials/IntroductionToWorkingWithLaserScannerData
+
+Add new display
+
+Laser scan
+
+set keyframe to laser
+
+set topic to /scan
