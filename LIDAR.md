@@ -17,6 +17,8 @@ rosrun urg_node urg_node
 
 http://wiki.ros.org/laser_pipeline/Tutorials/IntroductionToWorkingWithLaserScannerData
 
+rosrun rviz rviz
+
 Add new display
 
 Laser scan
