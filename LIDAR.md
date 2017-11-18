@@ -23,6 +23,6 @@ Add new display
 
 Laser scan
 
-set keyframe to laser
+set fixedframe to laser
 
 set topic to /scan
