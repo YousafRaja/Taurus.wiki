@@ -10,6 +10,7 @@ https://answers.ros.org/question/223524/is-it-possible-to-navigate-and-build-map
 May need to work on visualizing Odometer Data First
 
 PROGRESS:
+
 Hecktor Slam does not require odom data but it cannot handle fast turns.
 
 Following Navigation Stack Tutorial:
