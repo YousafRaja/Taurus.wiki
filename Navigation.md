@@ -11,7 +11,18 @@ May need to work on visualizing Odometer Data First
 
 PROGRESS:
 
-**It seems that Odometry info is already being published from the motor controller.**
+Need to create a transformPoint function that converts laser scan data from base_laser to base_link.
+
+Currently transformPoint can convert arbitrary point from base_laser to base link
+
+(http://wiki.ros.org/navigation/Tutorials/RobotSetup/TF).
+
+Next need to convert from laser scan data, perhaps like so:
+
+https://answers.ros.org/question/60239/how-to-extract-and-use-laser-data-from-scan-topic-in-ros-using-c/
+
+
+It seems that Odometry info is already being published from the motor controller.
 
 Hecktor Slam does not require odom data but it cannot handle fast turns.
 
