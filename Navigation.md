@@ -13,7 +13,7 @@ PROGRESS:
 
 Need to create a transformPoint function that converts laser scan data from base_laser to base_link.
 
-Currently transformPoint can convert arbitrary point from base_laser to base link
+Currently transformPoint (catkin_ws/src/robot_set_tf/src/tf_broadcaster.cpp) can convert arbitrary point from base_laser to base link
 
 (http://wiki.ros.org/navigation/Tutorials/RobotSetup/TF).
 
