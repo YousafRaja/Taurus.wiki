@@ -11,6 +11,8 @@ May need to work on visualizing Odometer Data First
 
 PROGRESS:
 
+**It seems that Odometry info is already being published from the motor controller.**
+
 Hecktor Slam does not require odom data but it cannot handle fast turns.
 
 Following Navigation Stack Tutorial:
