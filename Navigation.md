@@ -24,7 +24,7 @@ https://answers.ros.org/question/60239/how-to-extract-and-use-laser-data-from-sc
 ---
 It seems that Odometry info is already being published from the motor controller.
 
-Hecktor Slam does not require odom data but it cannot handle fast turns.
+Hecktor Slam does not require odom data but it cannot handle fast turns. So not an option.
 
 Following Navigation Stack Tutorial:
 http://wiki.ros.org/navigation/Tutorials/RobotSetup
