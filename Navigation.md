@@ -17,7 +17,7 @@ LaserScan data needs to be converted to PointCloud data so that it will be easie
 
 Found 2 packages that do this:
 
-https://github.com/tu-darmstadt-ros-pkg/hector_laserscan_to_pointcloud
+https://github.com/tu-darmstadt-ros-pkg/hector_laserscan_to_pointcloud <-- currently using this one
 
 https://github.com/team-vigir/vigir_lidar_proc
 
