@@ -25,6 +25,12 @@ To install the package, just have to download it from github and move it into ca
 
 Next have to do rosrun [package name] [node name] - note that autocomplete with tab may not find the package name on the first run.
 
+Next step will be to do:
+
+rosrun hector_laserscan_to_pointcloud laserscan_to_pointcloud_node
+
+and test the conversion from laserscan to pointcloud
+
 ---
 1/13/2018
 
