@@ -10,6 +10,17 @@ https://answers.ros.org/question/223524/is-it-possible-to-navigate-and-build-map
 May need to work on visualizing Odometer Data First
 
 PROGRESS:
+1/19/2018
+LaserScan data needs to be converted to PointCloud data so that it will be easier to apply transformations on it when converting to the base link/frame.
+
+Found 2 packages that do this:
+https://github.com/tu-darmstadt-ros-pkg/hector_laserscan_to_pointcloud
+https://github.com/team-vigir/vigir_lidar_proc
+
+To install the package, just have to download it from github and move it into catkin workspace with the other packages. Then do catkin_make and source catkin_ws.
+
+Next have to do rosrun [package name] [node name] - note that autocomplete with tab may not find the package name on the first run.
+
 ---
 1/13/2018
 
