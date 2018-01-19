@@ -12,6 +12,7 @@ May need to work on visualizing Odometer Data First
 PROGRESS:
 ---
 1/19/2018
+
 LaserScan data needs to be converted to PointCloud data so that it will be easier to apply transformations on it when converting to the base link/frame.
 
 Found 2 packages that do this:
