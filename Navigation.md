@@ -11,6 +11,15 @@ May need to work on visualizing Odometer Data First
 
 PROGRESS:
 ---
+1/26/2018
+
+No progress with the last package (no documentation). Currently trying to learn how to use the laser_geometry package which appears to be a more standard way to convert laserScans to pointCloud.
+
+http://wiki.ros.org/laser_geometry
+
+http://library.isr.ist.utl.pt/docs/roswiki/laser_pipeline(2f)Tutorials(2f)IntroductionToWorkingWithLaserScannerData.html
+
+---
 1/19/2018
 
 LaserScan data needs to be converted to PointCloud data so that it will be easier to apply transformations on it when converting to the base link/frame.
